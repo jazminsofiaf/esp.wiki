@@ -1,5 +1,5 @@
 ### watchdog timers (perro guardian)
-is an electronic or software timer that is used to detect and recover from computer malfunctions.
+A watchDog is an electronic or software timer that is used to detect and recover from computer malfunctions.
 Microcontrollers often include an integrated, on-chip watchdog.
 
 Watchdog timers are commonly found in embedded systems and other computer-controlled equipment where humans cannot easily access the equipment or would be unable to react to faults in a timely manner. In such systems, the computer cannot depend on a human to invoke a reboot if it hangs; it must be self-reliant.
