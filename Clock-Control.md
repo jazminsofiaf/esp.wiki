@@ -1,5 +1,3 @@
-# clock control
-
 ### watchdog timers (perro guardian)
 is an electronic or software timer that is used to detect and recover from computer malfunctions.
 Microcontrollers often include an integrated, on-chip watchdog.
