@@ -13,8 +13,8 @@ to detect and recover from booting errors
 
 
 ### watchdog actions
- 1. DISABLE,
- 2. INTERRUPT,
- 3. RESETCPU,
- 4. RESETSYSTEM, (reset system but not RTC)
- 5. RESETRTC, (reset system and RTC)
+ 1. DISABLE
+ 2. INTERRUPT
+ 3. RESETCPU
+ 4. RESETSYSTEM (reset system but not RTC)
+ 5. RESETRTC (reset system and RTC)
