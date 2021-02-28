@@ -1,25 +1,25 @@
-apagamos la imagen default
-1. `docker-machine stop`
 
-2. Conectamos nuestro dispositivo, y nos aseguramos que aparezca en /dev
-`ls /dev/ | grep usbserial`
+1. Stop docker machine `docker-machine stop`
 
-3. prendemos la imagen default
+2. Connect your device and make sure it apear in /dev/tty.* or /dev/cu.*
+`ls /dev/tty.* | grep usbserial`
+
+3. start docker machine default image
 `docker-machine start`
 
-4. le agregamos los devices en la ui de Virtual Box
+4. Add diverse in Virtual Box interface configuration
 
-5. le decimos a docker que use de deamon la imagen default que configuramos
+5. Tell docker to use the default image configured in Virtual Box
 `eval "$(docker-machine env default)"`
 
-6. borramos los containers con el mismo nombre
+6. Delete old container with name
 docker rm prueba_espflash
 
-7. entramos al container de forma interactiva
+7. enter the container in interactive mode
 `docker run  --name prueba_espflash -it --entrypoint /bin/bash -v "/Users/jazminferreiro/esp32/esp32-hal.git:/espflash" --privileged --device=/dev/tty.usbserial-0001 esprs/espflash`
 
-8. una vez dentro nos aseguramos que exista el directorio /dev/ttyUSB0 lo cual indica que reconoció nuestro device
+8. once inside make sure the usb0 divide exist inside directory /dev/ttyUSB0, which indicates the device is recognized
 `ls /dev/ | grep USB`
 
-9. dentro del container corremos el comando para grabar el ejemplo de blinky2: 
-`cargo espflash --chip=esp32  --example=blinky2 --features="xtensa-lx-rt/lx6,xtensa-lx/lx6,esp32-hal" /dev/ttyUSB0`
+9. inside the container, run the command to flash an example (in this case logger): 
+`cargo espflash --chip=esp32  --example=logger --features="xtensa-lx-rt/lx6,xtensa-lx/lx6,esp32-hal" /dev/ttyUSB0`
