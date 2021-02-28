@@ -6,8 +6,8 @@
 * [Getting started in Linux](https://github.com/jazminsofiaf/esp/wiki/Getting-started-in-linux)
 
 **Introduction**
-* [tty](https://github.com/jazminsofiaf/esp/wiki/tty)
 * [no standar](https://github.com/jazminsofiaf/esp/wiki/No-std)
+* [tty](https://github.com/jazminsofiaf/esp/wiki/tty)
 
 **Configuration**
 * [Clock control](https://github.com/jazminsofiaf/esp/wiki/Clock-Control)
