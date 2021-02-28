@@ -6,4 +6,4 @@ This project is a little spike to learn how to program a esp32 and esp866 with r
 * [the embebed rust book](https://rust-embedded.github.io/book/intro/index.html)
 * [esp32HAL](https://docs.rs/esp32-hal/0.2.0/esp32_hal/)
 
-[](https://github.com/jazminsofiaf/esp/blob/master/wiki_img/esp32img.webp)
+[](https://github.com/jazminsofiaf/esp/blob/master/wiki_img/esp32img.jpg)
