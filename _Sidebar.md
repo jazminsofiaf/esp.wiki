@@ -10,5 +10,5 @@
 * [no standar](https://github.com/jazminsofiaf/esp/wiki/No-std)
 
 **Peropherics**
-* [Gpins]
+* [Gpins](https://github.com/jazminsofiaf/esp/wiki/GPIO)
 * [UART](https://github.com/jazminsofiaf/esp/wiki/UART)
