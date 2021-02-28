@@ -6,6 +6,7 @@ The ESP32 chip has three UART controllers:
 
 Each UART controller is independently configurable with parameters such as baud rate, data bit length
 
+The C struct configuration:
 ```c
 const int uart_num = UART_NUM_2;
 uart_config_t uart_config = {
