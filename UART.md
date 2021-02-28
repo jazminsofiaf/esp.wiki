@@ -22,3 +22,6 @@ ESP_ERROR_CHECK(uart_param_config(uart_num, &uart_config));
 ```
 The baud rate is the rate at which information is transferred in a communication channel.
 In the serial port context, "9600 baud" means that the serial port is capable of transferring a maximum of 9600 bits per second.
+
+You can easily access serial port information in any unix platform with this command: 
+`stty -f /dev/ttyS0`
