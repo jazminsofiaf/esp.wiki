@@ -1,6 +1,6 @@
 **Wiki**
 * [Home]
 
-** Initial Configuration **
+**Initial Configuration**
 * [Getting started in Mac OS]
 * [Getting started in Linux]
