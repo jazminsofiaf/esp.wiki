@@ -6,6 +6,12 @@ Watchdog timers are commonly found in embedded systems and other computer-contro
 
 The watchdog has four stages. Each of these stages can take a configurable action after expiry of the corresponding period. When this action is done, it will move to the next stage. The stage is reset to the first when the watchdog timer is fed.
 
+The ESP32-C3 family contains three watchdog timers: one in each of the two timer groups (called Main System
+Watchdog Timers, or MWDT) and one in the RTC module (called the RTC Watchdog Timer, or RWDT).
+During the flash boot process, RWDT and the MWDT in timer group 0 (TIMG0) are enabled automatically in order
+to detect and recover from booting errors
+
+
 ### watchdog actions
  1. DISABLE,
  2. INTERRUPT,
