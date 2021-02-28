@@ -25,3 +25,5 @@ In the serial port context, "9600 baud" means that the serial port is capable of
 
 You can easily access serial port information in any unix platform with this command: 
 `stty -f /dev/ttyS0`
+
+you can also change the baud rate using `tty speed 4800 < /dev/ttyS0 > /dev/ttyS0`
