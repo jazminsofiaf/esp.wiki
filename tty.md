@@ -1,1 +1,1 @@
-In UNIX `/dev/tty*` is any device that acts like a _teletype_
+In UNIX a tty is a virtual terminal. The name acmes from historical teletypes. In ubuntu there are 7 and you can access using ctr + alt + fn. Inside the directory  `/dev/tty*` is any device that acts like a _teletype_
