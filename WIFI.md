@@ -1,1 +1,3 @@
-WIFI
+ESP32 can be configurated
+* Station mode (aka STA mode or Wi-Fi client mode). ESP32 connects to an access point.
+* AP mode (aka Soft-AP mode or Access Point mode). Stations connect to the ESP32.
