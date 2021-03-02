@@ -2,3 +2,5 @@ If we want to get any information into or out of our device like blinking a LED 
 <br>
 The HAL crate for a chip typically works by implementing a custom Trait for the raw structures exposed by the PAC. The PAC is the Peripheral Access Crate. This sort of crate more lower level, is a thin wrapper over the various memory-wrapper registers defined for your particular part-number of micro-controller you are using.
 ![image](https://github.com/jazminsofiaf/esp/blob/master/wiki_img/crates.png)
+
+The HAL often this trait will define a function called constrain() for single peripherals or split() for things like GPIO ports with multiple pins. This function will consume the underlying raw peripheral structure and return a new object with a higher-level API. 
