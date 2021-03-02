@@ -1,1 +1,2 @@
-No standar library
+In contrast to programming in a PC, programming in a device (bare metal environment) is harder because we don't have an operation system to rely on. System Interface like POSIX provides you with primitives to interact with various systems, such as file systems, networking, memory management, threads, etc. Standard libraries in turn usually depend on these primitives to implement their functionality. In a bare metal environment no code has been loaded before your program. Without the software provided by an OS we can not load the standard library. Instead the program can only use the hardware. 
+ To prevent rust from loading the standard library use `[no_std]`
