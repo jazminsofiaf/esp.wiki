@@ -1,3 +1,4 @@
+
 ### Internal clock
 The ESP32 device has an internal clock that internally is made by cristal oscillator. A crystal oscillator is an electronic oscillator circuit that uses the mechanical resonance of a vibrating crystal of piezoelectric material to create an electrical signal with a constant frequency.
 ***
@@ -6,6 +7,21 @@ Existen ciertos materiales como el cristal o el cuarzo que acumulan carga eléct
 
 
 ***
+### RTC
+RTC is the real time clock
+### APB
+APB is the Advanced Peripheral Bus
+
+
+We can set up clock control with
+```Rust
+    let mut clock_control = ClockControl::new(
+        peripherals.RTCCNTL, 
+        peripherals.APB_CTRL,
+        dport_clock_control,
+        esp32_hal::clock_control::XTAL_FREQUENCY_AUTO,
+    ).unwrap();
+```
 
 In the esp32 HAL create we can configured the cpu frequencies with this method
 ```Rust
