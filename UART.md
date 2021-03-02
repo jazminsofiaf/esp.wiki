@@ -20,7 +20,7 @@ uart_config_t uart_config = {
 // Configure UART parameters
 ESP_ERROR_CHECK(uart_param_config(uart_num, &uart_config));
 ```
-In rust esp32-hal create we can use the struct of default configuration
+In Rust esp32-hal create we can use the struct of default configuration
 ```Rust
  let mut uart0: Serial<_, _, _> = Serial::new(
         peripherals.UART0, 
