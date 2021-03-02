@@ -10,7 +10,7 @@ Existen ciertos materiales como el cristal o el cuarzo que acumulan carga eléct
 ### RTC
 RTC is the real time clock
 ### APB
-APB is the Advanced Peripheral Bus
+APB is the Advanced Peripheral Bus that is part of the architecture and is the support for simple, low bandidth peripherals
 
 
 We can set up clock control with
