@@ -7,6 +7,19 @@ Existen ciertos materiales como el cristal o el cuarzo que acumulan carga eléct
 
 ***
 
+In the esp32 HAL create we can configured the cpu frequencies with this struct
+```Rust
+pub fn set_cpu_frequencies<T1, T2, T3>(
+    &mut self,
+    cpu_source_default: CPUSource,
+    cpu_frequency_default: T1,
+    cpu_source_locked: CPUSource,
+    cpu_frequency_locked: T2,
+    cpu_source_apb_locked: CPUSource,
+    cpu_frequency_apb_locked: T3
+) -> Result<&mut Self, Error>
+```
+
 
 ### PPL
 PPL is the acronym of Phase locked loop. It is a control system that generates an output signal whose phase is related to the phase of an input signal
