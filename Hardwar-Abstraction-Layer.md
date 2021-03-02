@@ -1,1 +1,1 @@
-If we want to get any information into or out of our system
+If we want to get any information into or out of our device like blinking a LED or detecting a button press hat blinking an LED, detecting a button press. We would use a **HAL Crate**: These crates offer a more user-friendly API for your particular processor, often by implementing some common traits defined in embedded-hal.
