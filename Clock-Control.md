@@ -1,6 +1,6 @@
 
 ### Internal clock
-The ESP32 device has an internal clock that internally is made by cristal oscillator. A crystal oscillator is an electronic oscillator circuit that uses the mechanical resonance of a vibrating crystal of piezoelectric material to create an electrical signal with a constant frequency.
+The ESP32 device has an internal clock that internally use a cristal oscillator. A crystal oscillator is an electronic oscillator circuit that uses the mechanical resonance of a vibrating crystal of piezoelectric material to create an electrical signal with a constant frequency.
 ***
 
 Existen ciertos materiales como el cristal o el cuarzo que acumulan carga eléctrica en respuesta a la aplicación de stress mecánico (presión o calor sobre las partículas de un elemento). Esto se llama piezoelectricidad. La piezoelectricidad es un fenómeno que ocurre cuando los estos materiales al ser sometidos a tensiones mecánicas adquieren una polarización eléctrica y aparece una diferencia de potencial en su superficie. El fenómeno también ocurre a la inversa, si el cristal se somete a un campo eléctrico se deforma bajo la acción de fuerzas internas. 
