@@ -7,7 +7,7 @@ Existen ciertos materiales como el cristal o el cuarzo que acumulan carga eléct
 
 ***
 
-In the esp32 HAL create we can configured the cpu frequencies with this struct
+In the esp32 HAL create we can configured the cpu frequencies with this method
 ```Rust
 pub fn set_cpu_frequencies<T1, T2, T3>(
     &mut self,
@@ -19,6 +19,12 @@ pub fn set_cpu_frequencies<T1, T2, T3>(
     cpu_frequency_apb_locked: T3
 ) -> Result<&mut Self, Error>
 ```
+
+This method Set CPU default, locked and apb frequencies for Dynamic Frequency Switching.
+The default source and frequency are used when no locks are acquired (typically this would be the lowest frequency).
+The cpu_locked source & frequency are used when the cpu frequency is locked, unless an apb lock is acquired and the apb_locked frequency is higher then the cpu_locked frequency.
+The apb_locked source & frequency is used when peripherals request a locked apb frequency.
+This function switches to the default source & frequency (locks can not have been acquired yet as this can only be done from ClockControlConfig).
 
 
 ### PPL
