@@ -8,6 +8,7 @@
 **Introduction**
 * [no standar](https://github.com/jazminsofiaf/esp/wiki/No-std)
 * [tty](https://github.com/jazminsofiaf/esp/wiki/tty)
+* [HAL](https://github.com/jazminsofiaf/esp/wiki/Hardwar-Abstraction-Layer)
 
 **Configuration**
 * [Clock control](https://github.com/jazminsofiaf/esp/wiki/Clock-Control)
