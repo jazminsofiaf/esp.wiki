@@ -16,3 +16,6 @@
 **Peropherics**
 * [Gpins](https://github.com/jazminsofiaf/esp/wiki/GPIO)
 * [UART](https://github.com/jazminsofiaf/esp/wiki/UART)
+
+**Networking**
+* [WI-FI](https://github.com/jazminsofiaf/esp/wiki/WIFI)
