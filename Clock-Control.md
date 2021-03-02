@@ -8,9 +8,9 @@ Existen ciertos materiales como el cristal o el cuarzo que acumulan carga eléct
 
 ***
 ### RTC
-RTC is the real time clock
+RTC is the real time clock. It is an electronic device that measures the passage of time. It use a crystal oscillator.
 ### APB
-APB is the Advanced Peripheral Bus that is part of the architecture and is the support for simple, low bandwidth peripherals
+APB is the Advanced Peripheral Bus that is part of the advanced microcontroller bus architecture and is the support for simple, low bandwidth peripherals.
 
 
 We can set up clock control with
