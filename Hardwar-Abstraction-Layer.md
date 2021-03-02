@@ -1,1 +1,3 @@
 If we want to get any information into or out of our device like blinking a LED or detecting a button press hat blinking an LED, detecting a button press. We would use a **[HAL Crate](https://docs.rs/esp32-hal/0.2.0/esp32_hal/)**: These crates offer a more user-friendly API for your particular processor, often by implementing some common traits defined in embedded-hal.
+<br>
+The HAL crate for a chip typically works by implementing a custom Trait for the raw structures exposed by the PAC. The PAC is the Peripheral Access Crate. This sort of crate more lower level, is a thin wrapper over the various memory-wrapper registers defined for your particular part-number of micro-controller you are using
