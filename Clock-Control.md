@@ -8,7 +8,8 @@ Existen ciertos materiales como el cristal o el cuarzo que acumulan carga eléct
 ***
 
 
-
+### PPL
+PPL is the acronym of Phase locked loop. It is a control system that generates an output signal whose phase is related to the phase of an input signal
 
 
 ### watchdog timers (perro guardian)
