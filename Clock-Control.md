@@ -31,7 +31,7 @@ for example we can use:
 ```Rust
  clock_control.set_cpu_frequencies(PLL, 240.MHz(), PLL, 240.MHz(), PLL, 240.MHz()).unwrap();
 ```
-### PPL CPU Source
+### PPL CPUSource
 PPL is the acronym of Phase locked loop. It is a control system that generates an output signal whose phase is related to the phase of an input signal
 
 
