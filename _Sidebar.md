@@ -17,5 +17,8 @@
 * [Gpins](https://github.com/jazminsofiaf/esp/wiki/GPIO)
 * [UART](https://github.com/jazminsofiaf/esp/wiki/UART)
 
+**Storage**
+* [NVS](https://github.com/jazminsofiaf/esp/wiki/NVS)
+
 **Networking**
 * [WI-FI](https://github.com/jazminsofiaf/esp/wiki/WIFI)
