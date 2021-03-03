@@ -1,3 +1,8 @@
+We recomend use docker image esprs/espflash from dockerhub
+Inside the image you can use cargo-espflash to flash the device
+
+```cargo espflash [--board-info] [--ram] [--release] [--example EXAMPLE] [--chip {esp32,esp8266}] [--tool {{cargo,xargo,xbuild}}] <serial>```
+
 
 1. Stop docker machine `docker-machine stop`
 
