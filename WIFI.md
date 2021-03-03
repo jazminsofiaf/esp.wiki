@@ -33,4 +33,4 @@ static bool wifi_join(const char *ssid, const char *pass, int timeout_ms)
 }
 ```
 
-SSID is the identifier of a service set (a group of wireless network devices). Normally it is broadcast in the clear by stations in beacon packets to announce the presence of a network and seen by users as a wireless network name.
+SSID is the identifier of a service set (a group of wireless network devices). Normally it is broadcast in the clear by stations in beacon packets to announce the presence of a network and seen by users as a wireless network name. In other words is the name of your wifi.
