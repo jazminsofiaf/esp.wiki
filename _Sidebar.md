@@ -13,6 +13,9 @@
 **Configuration**
 * [Clock control](https://github.com/jazminsofiaf/esp/wiki/Clock-Control)
 
+**Introduction**
+* [Handle errors](https://github.com/jazminsofiaf/esp/wiki/Handle-errors)
+
 **Peropherics**
 * [Gpins](https://github.com/jazminsofiaf/esp/wiki/GPIO)
 * [UART](https://github.com/jazminsofiaf/esp/wiki/UART)
