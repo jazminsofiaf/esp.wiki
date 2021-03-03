@@ -32,3 +32,5 @@ static bool wifi_join(const char *ssid, const char *pass, int timeout_ms)
     return (bits & CONNECTED_BIT) != 0;
 }
 ```
+
+SSID is the identifier of a service set (a group of wireless network devices).
