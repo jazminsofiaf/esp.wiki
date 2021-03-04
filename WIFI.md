@@ -1,3 +1,6 @@
+AP -> access point (router)
+STATION -> device connected to AP
+
 ESP32 can be configurated
 * Scanning for access points (active & passive scanning)
 * Station mode (aka STA mode or Wi-Fi client mode). ESP32 connects to an access point.
