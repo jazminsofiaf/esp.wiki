@@ -1,4 +1,5 @@
 AP -> access point (router)
+<BR>
 STATION -> device connected to AP
 
 ESP32 can be configurated
