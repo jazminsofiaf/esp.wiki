@@ -1,0 +1,1 @@
+Xargo builds and manages sysroots (a directory which is considered to be the root directory for the purpose of locating headers and libraries) `rustc --print sysroot`.
