@@ -15,7 +15,7 @@ for example
 3. start docker machine default image
 `docker-machine start`
 
-4. Add diverse in Virtual Box interface configuration
+4. Add the divise in Virtual Box interface configuration
 
 5. Tell docker to use the default image configured in Virtual Box
 `eval "$(docker-machine env default)"`
