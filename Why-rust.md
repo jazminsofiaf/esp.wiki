@@ -10,7 +10,7 @@ The ownership is a concept created to avoid bugs such as the famous null pointer
 
 Based on RAII pattern, when a variable goes out of scope, the value will be dropped, so to avoid problems it should be only one variable that owns each value. A value could change owner throw life program but there can only be one owner at a time.
 
-Let me explain it a little
+Let me explain it with a little example
 
 ```
 fn use_and_drop(x: Box<i32>) {
