@@ -21,9 +21,13 @@
 **Peropherics**
 * [Gpins](https://github.com/jazminsofiaf/esp/wiki/GPIO)
 * [UART](https://github.com/jazminsofiaf/esp/wiki/UART)
+* [I2C](https://github.com/jazminsofiaf/esp/wiki/I2C)
 
 **Storage**
 * [NVS](https://github.com/jazminsofiaf/esp/wiki/NVS)
+
+**Sensor**
+* [Accelerometer](https://github.com/jazminsofiaf/esp/wiki/Accelerometer)
 
 **Networking**
 * [WI-FI](https://github.com/jazminsofiaf/esp/wiki/WIFI)
