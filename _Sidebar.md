@@ -1,5 +1,6 @@
 **Wiki**
 * [Home](https://github.com/jazminsofiaf/esp/wiki)
+* [Why Rust?](https://github.com/jazminsofiaf/esp/Why-rust) 
 
 **Initial Configuration**
 * [Getting started in Mac OS](https://github.com/jazminsofiaf/esp/wiki/Configuration-for-mac)
