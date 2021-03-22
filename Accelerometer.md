@@ -12,7 +12,7 @@ if we look at the sensor, we can see several pins, in order they are:
 * SDA serial data (I2C)
 * SCL serial communications clock
 
-you can check the technical sheet here
+you can check the technical sheet [here](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL345.pdf)
 
 The ground pin be always connected to circuit board ground. VCC is the power input of a device. It may be positive or negative with respect to GND.
 
